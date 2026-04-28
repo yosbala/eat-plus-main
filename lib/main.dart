@@ -52,7 +52,11 @@ Future<void> main() async {
       );
 
       const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
-      final initSettings = InitializationSettings(android: androidInit);
+      const darwinInit = DarwinInitializationSettings();
+      final initSettings = InitializationSettings(
+        android: androidInit,
+        iOS: darwinInit,
+      );
       await _localNotifications.initialize(
         initSettings,
         onDidReceiveNotificationResponse: (response) {},

@@ -16,6 +16,8 @@ import 'network/api_service.dart';
 import 'package:eat_plus/utils/util_functions.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 
+
+
 import 'firebase_options.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();

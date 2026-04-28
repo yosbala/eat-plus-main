@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "986224587827",
+    "project_id": "eatsplus-food-ordering",
+    "storage_bucket": "eatsplus-food-ordering.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986224587827:android:922350e83078419a0e5f46",
+        "android_client_info": {
+          "package_name": "com.eatplus.eat_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxc1UsFX3_eqFzbDx0opUnk4-SxgInyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986224587827:android:3c293f367985171c0e5f46",
+        "android_client_info": {
+          "package_name": "com.eatsplus.eatsplus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxc1UsFX3_eqFzbDx0opUnk4-SxgInyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986224587827:android:a3caa52b46a635890e5f46",
+        "android_client_info": {
+          "package_name": "com.eatsplus.orderprocurement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXxc1UsFX3_eqFzbDx0opUnk4-SxgInyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
